@@ -1,5 +1,7 @@
 # compas_viewer on wgpu: a spike
 
+![A million bricks flying between a vault, a tower, a torus and a sphere](demo/million-bricks.gif)
+
 ![A vault, the storm in between, and a close-up of a torus, all made of a million bricks](demo/million-bricks.png)
 
 **A million bricks, each with its own physics, inside compas_viewer.** They assemble into a vault, blow

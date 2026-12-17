@@ -2,6 +2,7 @@
 
     python demo/million_bricks.py            # needs the wgpu-viewport branch
     python demo/million_bricks.py 250000     # fewer bricks
+    python demo/million_bricks.py --record   # write frames for the movie, without a window
 
 A compute shader integrates every brick on the GPU: a spring pulls it to its place on
 a COMPAS shape, and turbulence throws it around in between. Nothing is copied back to
@@ -11,6 +12,7 @@ Python. Orbit, pan and zoom as usual while it runs.
 import sys
 import time
 from collections import deque
+from pathlib import Path
 
 import numpy as np
 import pygfx as gfx
@@ -198,8 +200,9 @@ class Simulation:
         self.start = self.last = time.perf_counter()
         self.frames: deque[float] = deque(maxlen=120)
 
-    def step(self) -> None:
-        now = time.perf_counter()
+    def step(self, now: float | None = None) -> None:
+        """Advance to the current time, or to a given time when recording."""
+        now = time.perf_counter() if now is None else now
         elapsed, dt = now - self.start, min(now - self.last, 1 / 30)
         self.frames.append(now - self.last)
         self.last = now
@@ -218,8 +221,24 @@ class Simulation:
         self.device.queue.submit([encoder.finish()])
 
 
+def record(simulation: Simulation, viewport, fps: int = 25, physics: int = 4) -> None:
+    """Play one round of shapes at real speed, and save a picture for every movie frame."""
+    folder = Path("/tmp/bricks-movie")
+    folder.mkdir(exist_ok=True)
+    viewport.resize(1000, 620)
+    viewport.camera.distance = 21
+    simulation.start = simulation.last = 0.0
+    seconds = HOLD * (simulation.shapes + 1)
+    for frame in range(int(seconds * fps)):
+        for part in range(physics):
+            simulation.step((frame + (part + 1) / physics) / fps)
+        viewport.camera.rotation.set(np.radians(68), 0, 0.6 + 2 * np.pi * frame / fps / (HOLD * simulation.shapes), False)
+        if frame >= HOLD * fps:  # the first round starts from a cloud, so the loop begins after it
+            viewport.grabFramebuffer().save(str(folder / f"{frame - int(HOLD * fps):04d}.jpg"), quality=92)
+
+
 def main() -> None:
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else 1_000_000
+    n = next((int(a) for a in sys.argv[1:] if a.isdigit()), 1_000_000)
     config = Config()
     config.renderer.view = "perspective"
     config.renderer.show_grid = True
@@ -236,6 +255,10 @@ def main() -> None:
     viewport.camera.target.set(0, 0, 3, False)
     viewport.camera.distance = 24
     viewport.camera.rotation.set(np.radians(68), 0, 0.6, False)
+
+    if "--record" in sys.argv:
+        record(simulation, viewport)
+        return
 
     log = []
 
