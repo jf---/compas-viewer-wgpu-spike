@@ -16,6 +16,8 @@ LABELS = {
     "pygfx-naive": "pygfx, one object per box",
     "pygfx-batched": "pygfx, batched",
 }
+# The chart compares the two real options. The other two are controls, kept in the tables.
+HEADLINE = {"gl": "compas_viewer 3.0 (OpenGL)", "pygfx-batched": "pygfx (wgpu)"}
 STYLE = {"gl": ("#1f2937", "o"), "gl-fixed": ("#8a94a6", "s"), "pygfx-naive": ("#e08a1e", "^"), "pygfx-batched": ("#1769d2", "D")}
 PANELS = [
     ("orbit", 1.0, "Orbit, opaque"),
@@ -64,7 +66,7 @@ def main() -> None:
 
     figure, axes = plt.subplots(1, len(PANELS), figsize=(19, 4.6), sharey=True, constrained_layout=True)
     for axis, (metric, opacity, title) in zip(axes, PANELS):
-        for backend, label in LABELS.items():
+        for backend, label in HEADLINE.items():
             points = [(n, np.median(v)) for n in counts if (v := values(backend, n, opacity, metric))]
             color, marker = STYLE[backend]
             axis.plot(*zip(*points), marker=marker, color=color, label=label, linewidth=2, markersize=6)

@@ -6,6 +6,8 @@ It backs up [compas_viewer#235](https://github.com/compas-dev/compas_viewer/issu
 
 ![results](results/results.png)
 
+The chart shows the two real options. The other two cases below are controls that explain the difference.
+
 Numbers: [results/results.md](results/results.md). Raw data: [results/results.json](results/results.json).
 
 ## What is compared
