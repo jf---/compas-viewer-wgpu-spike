@@ -64,8 +64,10 @@ def main() -> None:
     out += [f"Failed: {r['backend']} n={r['n']} opacity={r['opacity']}: {r['error'][-200:]}" for r in failed]
     (RESULTS / "results.md").write_text("\n".join(out) + "\n")
 
-    figure, axes = plt.subplots(1, len(PANELS), figsize=(19, 4.6), sharey=True, constrained_layout=True)
-    for axis, (metric, opacity, title) in zip(axes, PANELS):
+    # Picking stays out of the chart: the viewer widens edges to 8 px when picking, pygfx here does not.
+    panels = [panel for panel in PANELS if panel[0] != "pick"]
+    figure, axes = plt.subplots(1, len(panels), figsize=(16, 4.6), sharey=True, constrained_layout=True)
+    for axis, (metric, opacity, title) in zip(axes, panels):
         for backend, label in HEADLINE.items():
             points = [(n, np.median(v)) for n in counts if (v := values(backend, n, opacity, metric))]
             color, marker = STYLE[backend]

@@ -33,8 +33,10 @@ box for nine picks; the score is in the raw data.
   draw. That is an approximation, and it picks the wrong object in places.
 - Moving all objects is one array write in `pygfx-batched` and one call per object in the others.
   OpenGL could upload one array too.
-- Picking reads one pixel. The viewer draws an ID pass for each pick; pygfx writes IDs during the normal
-  frame, so part of its cost is in the frame time. Region snapping with depth is not covered.
+- The pick timings are not like for like, so they are in the tables but not in the chart. The viewer draws an
+  ID pass for each pick and widens edges to 8 px so they are easier to hit; pygfx writes IDs during the
+  normal frame and does not widen. That is also why the viewer returns a neighboring box for 3 of the 9
+  test picks at 10,000 objects. Region snapping with depth is not covered.
 - Everything renders offscreen. Presenting in a Qt window is not measured.
 - One machine, one kind of geometry.
 
@@ -44,5 +46,4 @@ box for nine picks; the score is in the raw data.
     .venv/bin/python bench/run.py       # about 20 minutes, --quick for a short run
     .venv/bin/python bench/report.py
 
-With the pixi manifest in place: `pixi run bench`, then `pixi run report`. A process that
-passes 10 GB is stopped.
+A process that passes 10 GB of memory is stopped.
