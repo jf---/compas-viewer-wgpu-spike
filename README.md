@@ -13,9 +13,14 @@ The point is not only that it draws fast. A compute shader moves the bricks on t
 buffers that the renderer draws from, so nothing travels back to Python. The macOS version of OpenGL
 has no compute shaders. It is one Python file: [demo/million_bricks.py](demo/million_bricks.py).
 
-    python demo/million_bricks.py            # or a smaller number, such as 250000
+It runs on the experimental [`wgpu-viewport`](https://github.com/jf---/compas_viewer/tree/wgpu-viewport)
+branch of compas_viewer:
 
-The demo needs the experimental `wgpu-viewport` branch of compas_viewer, which is not published yet.
+    git clone https://github.com/jf---/compas-viewer-wgpu-spike.git && cd compas-viewer-wgpu-spike
+    uv venv --python 3.13
+    uv pip install "compas_viewer @ git+https://github.com/jf---/compas_viewer.git@wgpu-viewport" "pygfx==0.18.0"
+    uv run --no-project python demo/million_bricks.py            # or a smaller number, such as 250000
+
 The bricks are drawn by the demo itself, as one instanced object. They are not a million COMPAS scene
 objects, and cannot be selected one by one.
 
