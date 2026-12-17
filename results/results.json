@@ -1,0 +1,2646 @@
+{
+ "environment": {
+  "date": "2026-12-17T10:30:07",
+  "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.14",
+  "packages": {
+   "compas": "3.0.0",
+   "compas_viewer": "3.0.0",
+   "pygfx": "0.18.0",
+   "wgpu": "0.33.0",
+   "PySide6": "6.12.1",
+   "PyOpenGL": "4.0.0",
+   "numpy": "2.5.5"
+  }
+ },
+ "runs": [
+  {
+   "backend": "gl",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.27798845799407,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 1.2437499972293153,
+    "p95": 1.543814892647788,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.4510000075679272,
+    "p95": 3.322016997844912,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.382374499575235,
+    "p95": 2.546292000624817,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.5934169971151277,
+    "p95": 2.987814589869231,
+    "samples": 300
+   },
+   "pick": {
+    "median": 2.433499990729615,
+    "p95": 2.831424697069451,
+    "samples": 300
+   },
+   "peak_rss_mb": 263.390625,
+   "repeat": 0
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 0.919833167019533,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.6623329827561975,
+    "p95": 0.8362243504961953,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.883250501123257,
+    "p95": 2.0447771239560097,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 1.8837084935512394,
+    "p95": 2.6842044506338425,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.0014789915876463,
+    "p95": 3.044039264204912,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.718354513286613,
+    "p95": 2.0515684213023633,
+    "samples": 300
+   },
+   "peak_rss_mb": 263.640625,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.483294624980772,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 3.704479488078505,
+    "p95": 4.931259757722729,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 6.396791504812427,
+    "p95": 8.009604792459868,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 5.9882505011046305,
+    "p95": 6.615083660290111,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 13.289750000694767,
+    "p95": 15.59513320098631,
+    "samples": 149
+   },
+   "pick": {
+    "median": 1.442603999748826,
+    "p95": 1.5990764382877387,
+    "samples": 300
+   },
+   "peak_rss_mb": 164.9375,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.1526740829867776,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.0059165069833398,
+    "p95": 1.211177093500737,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.44416699570138,
+    "p95": 3.823089577781502,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.3825625103199854,
+    "p95": 3.7727788512711413,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.394583512796089,
+    "p95": 3.828976787917782,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.4218124997569248,
+    "p95": 1.5727208607131615,
+    "samples": 300
+   },
+   "peak_rss_mb": 150.046875,
+   "repeat": 0
+  },
+  {
+   "backend": "gl",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 2.932880499982275,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 6.607749994145706,
+    "p95": 6.894499994814396,
+    "samples": 221
+   },
+   "orbit": {
+    "median": 9.000874997582287,
+    "p95": 9.928000014042482,
+    "samples": 221
+   },
+   "move_one": {
+    "median": 8.66314599988982,
+    "p95": 9.464872811804526,
+    "samples": 230
+   },
+   "move_all": {
+    "median": 9.916208509821445,
+    "p95": 10.59819198999321,
+    "samples": 200
+   },
+   "pick": {
+    "median": 8.523333992343396,
+    "p95": 9.292803792050108,
+    "samples": 235
+   },
+   "peak_rss_mb": 300.5625,
+   "repeat": 0
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 2.6658650830213446,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.6258334906306118,
+    "p95": 0.8694645846844651,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.8406250057742,
+    "p95": 3.070354128431063,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.8463960043154657,
+    "p95": 3.0436965011176653,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 4.028479001135565,
+    "p95": 4.545483010588214,
+    "samples": 300
+   },
+   "pick": {
+    "median": 2.2533750016009435,
+    "p95": 2.5166732564684935,
+    "samples": 300
+   },
+   "peak_rss_mb": 291.8125,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 3.486286500003189,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 26.487041992368177,
+    "p95": 30.71934998733923,
+    "samples": 65
+   },
+   "orbit": {
+    "median": 30.516874976456165,
+    "p95": 36.3956170156598,
+    "samples": 65
+   },
+   "move_one": {
+    "median": 28.92850001808256,
+    "p95": 30.95790840452537,
+    "samples": 69
+   },
+   "move_all": {
+    "median": 104.26464599731844,
+    "p95": 110.29598508612253,
+    "samples": 20
+   },
+   "pick": {
+    "median": 1.5374999929917976,
+    "p95": 1.7423277618945578,
+    "samples": 300
+   },
+   "peak_rss_mb": 284.90625,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 1.2009160830057226,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9943745099008083,
+    "p95": 1.3884767598938197,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 3.6119164869887754,
+    "p95": 4.085514893813524,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 3.8422710058512166,
+    "p95": 4.264744062675163,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 3.731104006874375,
+    "p95": 3.991231524560135,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.4390625001396984,
+    "p95": 1.559564251510892,
+    "samples": 300
+   },
+   "peak_rss_mb": 153.5,
+   "repeat": 0
+  },
+  {
+   "backend": "gl",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 40.791108042001724,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 56.099083507433534,
+    "p95": 57.37582469591871,
+    "samples": 32
+   },
+   "orbit": {
+    "median": 64.36402100371197,
+    "p95": 67.57707255892456,
+    "samples": 32
+   },
+   "move_one": {
+    "median": 66.47235398122575,
+    "p95": 69.34440243785502,
+    "samples": 30
+   },
+   "move_all": {
+    "median": 74.58616700023413,
+    "p95": 76.69837871217169,
+    "samples": 27
+   },
+   "pick": {
+    "median": 61.655708006583154,
+    "p95": 63.45471719978377,
+    "samples": 33
+   },
+   "peak_rss_mb": 619.546875,
+   "repeat": 0
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 42.68272899999283,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.86077100422699,
+    "p95": 1.0397684513009153,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 4.557687498163432,
+    "p95": 5.32115353125846,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 4.28747950354591,
+    "p95": 5.094079140690155,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 17.36766699468717,
+    "p95": 20.748270500916988,
+    "samples": 111
+   },
+   "pick": {
+    "median": 6.283041991991922,
+    "p95": 6.657793745398521,
+    "samples": 300
+   },
+   "peak_rss_mb": 701.203125,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 28.451589208998485,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 264.67739600047935,
+    "p95": 296.8867460469482,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 352.645291495719,
+    "p95": 394.3213938939152,
+    "samples": 10
+   },
+   "move_one": {
+    "median": 338.802875005058,
+    "p95": 349.34626075119013,
+    "samples": 10
+   },
+   "move_all": {
+    "median": 1174.377083487343,
+    "p95": 1237.1877975470852,
+    "samples": 10
+   },
+   "pick": {
+    "median": 1.5511045057792217,
+    "p95": 2.0301297947298735,
+    "samples": 300
+   },
+   "peak_rss_mb": 1498.59375,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 1.781256874994142,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.002853998215869,
+    "p95": 1.436180945893284,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3398755001835525,
+    "p95": 3.6250482065952383,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.472833002684638,
+    "p95": 2.8654232592089106,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 4.259937486494891,
+    "p95": 4.665853499318473,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.5188539982773364,
+    "p95": 1.7450330677093007,
+    "samples": 300
+   },
+   "peak_rss_mb": 179.109375,
+   "repeat": 0
+  },
+  {
+   "backend": "gl",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.0820268750248943,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 6.570958998054266,
+    "p95": 7.034766802098602,
+    "samples": 257
+   },
+   "orbit": {
+    "median": 7.8063329856377095,
+    "p95": 8.51135880802758,
+    "samples": 257
+   },
+   "peak_rss_mb": 262.96875,
+   "repeat": 0
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 0.9642906670051161,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 5.838020995724946,
+    "p95": 6.222950354276691,
+    "samples": 282
+   },
+   "orbit": {
+    "median": 7.051146007142961,
+    "p95": 7.682705609477125,
+    "samples": 282
+   },
+   "peak_rss_mb": 262.671875,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.3047350000124425,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 3.3578749862499535,
+    "p95": 3.868394371238537,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 6.011292003677227,
+    "p95": 6.5792708555818535,
+    "samples": 300
+   },
+   "peak_rss_mb": 157.46875,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.0718965000123717,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9721245005493984,
+    "p95": 1.332954138342757,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3440414952347055,
+    "p95": 3.5348271092516375,
+    "samples": 300
+   },
+   "peak_rss_mb": 152.0,
+   "repeat": 0
+  },
+  {
+   "backend": "gl",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 2.6852955000067595,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 58.061541509232484,
+    "p95": 59.144960387493484,
+    "samples": 34
+   },
+   "orbit": {
+    "median": 59.84616700152401,
+    "p95": 61.02107914048247,
+    "samples": 34
+   },
+   "peak_rss_mb": 288.703125,
+   "repeat": 0
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 2.774922249984229,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 51.84997899050359,
+    "p95": 52.71226689656032,
+    "samples": 38
+   },
+   "orbit": {
+    "median": 53.474625005037524,
+    "p95": 54.50455635145772,
+    "samples": 38
+   },
+   "peak_rss_mb": 299.703125,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 3.457771125016734,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 24.88852050737478,
+    "p95": 26.11970829893835,
+    "samples": 70
+   },
+   "orbit": {
+    "median": 28.894583505461924,
+    "p95": 30.497893747815397,
+    "samples": 70
+   },
+   "peak_rss_mb": 282.453125,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 1.191477374988608,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9705835109343752,
+    "p95": 1.2712288415059447,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3067499860189855,
+    "p95": 2.6605746985296723,
+    "samples": 300
+   },
+   "peak_rss_mb": 153.0,
+   "repeat": 0
+  },
+  {
+   "backend": "gl",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 45.37633654201636,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 579.5547705056379,
+    "p95": 592.3924899514532,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 580.7136875082506,
+    "p95": 593.4785873469082,
+    "samples": 10
+   },
+   "peak_rss_mb": 694.59375,
+   "repeat": 0
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 43.75364849998732,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 512.3834579862887,
+    "p95": 521.9838188946596,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 513.7226874940097,
+    "p95": 523.178223244031,
+    "samples": 10
+   },
+   "peak_rss_mb": 683.71875,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 26.134147167002084,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 256.0214580007596,
+    "p95": 304.6069998381426,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 338.81520850991365,
+    "p95": 393.2826665302854,
+    "samples": 10
+   },
+   "peak_rss_mb": 1485.484375,
+   "repeat": 0
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 1.7479840829910245,
+   "picked_correctly": "8/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.1424375115893781,
+    "p95": 1.4777208372834139,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.6108960155397654,
+    "p95": 4.195149983570445,
+    "samples": 300
+   },
+   "peak_rss_mb": 176.390625,
+   "repeat": 0
+  },
+  {
+   "backend": "gl",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.1425096669991035,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 1.08141649980098,
+    "p95": 1.364689895126503,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.6056455060606822,
+    "p95": 2.507614593196195,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 1.5338330122176558,
+    "p95": 1.8804518025717698,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 1.703687506960705,
+    "p95": 2.5475565606029704,
+    "samples": 300
+   },
+   "pick": {
+    "median": 2.3160420096246526,
+    "p95": 2.723160087771248,
+    "samples": 300
+   },
+   "peak_rss_mb": 213.109375,
+   "repeat": 1
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 0.8938964999979362,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.6403540028259158,
+    "p95": 0.8678663245518693,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.1494579957798123,
+    "p95": 1.8173027056036517,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 1.1602705053519458,
+    "p95": 1.5430797939188794,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 1.2767709995387122,
+    "p95": 1.457198247953784,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.8871249922085553,
+    "p95": 2.4934166809543967,
+    "samples": 300
+   },
+   "peak_rss_mb": 213.296875,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.379436415998498,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 2.86968749423977,
+    "p95": 3.4609065580298193,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 5.227000001468696,
+    "p95": 6.160776449542027,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 5.6730000069364905,
+    "p95": 6.260289299825672,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 13.561375002609566,
+    "p95": 14.801750192418694,
+    "samples": 149
+   },
+   "pick": {
+    "median": 1.4742710045538843,
+    "p95": 1.6281702046399005,
+    "samples": 300
+   },
+   "peak_rss_mb": 118.0625,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.090504041989334,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9823125001275912,
+    "p95": 1.4128402326605283,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.336354009457864,
+    "p95": 3.002611063129736,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.6629585045157,
+    "p95": 3.991583939932753,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.70733299839776,
+    "p95": 4.056430610944517,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.4984999870648608,
+    "p95": 1.6377256062696688,
+    "samples": 300
+   },
+   "peak_rss_mb": 104.34375,
+   "repeat": 1
+  },
+  {
+   "backend": "gl",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 2.712698041985277,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 6.483271004981361,
+    "p95": 7.234509795671329,
+    "samples": 238
+   },
+   "orbit": {
+    "median": 8.40602048265282,
+    "p95": 9.907895514334085,
+    "samples": 238
+   },
+   "move_one": {
+    "median": 8.413458010181785,
+    "p95": 9.411417006049305,
+    "samples": 241
+   },
+   "move_all": {
+    "median": 9.806624992052093,
+    "p95": 10.786858695792034,
+    "samples": 203
+   },
+   "pick": {
+    "median": 7.927500002551824,
+    "p95": 8.784166842815466,
+    "samples": 250
+   },
+   "peak_rss_mb": 240.109375,
+   "repeat": 1
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 2.718656541983364,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.5805000109830871,
+    "p95": 0.8574580118875019,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.4382499939529225,
+    "p95": 2.5680458056740485,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.900146006140858,
+    "p95": 3.191037496435456,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.3142709978856146,
+    "p95": 3.878620831528679,
+    "samples": 300
+   },
+   "pick": {
+    "median": 2.0640209841076285,
+    "p95": 2.431032706226688,
+    "samples": 300
+   },
+   "peak_rss_mb": 241.5,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 3.5828592499892693,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 25.996083015343174,
+    "p95": 27.520562399877235,
+    "samples": 67
+   },
+   "orbit": {
+    "median": 30.113082990283147,
+    "p95": 31.463841986260377,
+    "samples": 67
+   },
+   "move_one": {
+    "median": 29.79208398028277,
+    "p95": 32.617633312474936,
+    "samples": 67
+   },
+   "move_all": {
+    "median": 108.90708398073912,
+    "p95": 115.49526252201758,
+    "samples": 19
+   },
+   "pick": {
+    "median": 1.4948960160836577,
+    "p95": 1.6919420144404285,
+    "samples": 300
+   },
+   "peak_rss_mb": 247.625,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 1.226785667007789,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.1794795136665925,
+    "p95": 1.9043128530029207,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.6384994998807088,
+    "p95": 4.538408310327213,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 3.906187499524094,
+    "p95": 5.55374520190526,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 4.060208506416529,
+    "p95": 4.674961831187829,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.7166245088446885,
+    "p95": 2.661116950912401,
+    "samples": 300
+   },
+   "peak_rss_mb": 109.125,
+   "repeat": 1
+  },
+  {
+   "backend": "gl",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 40.85465937500703,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 60.453084006439894,
+    "p95": 64.5632995874621,
+    "samples": 29
+   },
+   "orbit": {
+    "median": 69.88408300094306,
+    "p95": 73.84595019975677,
+    "samples": 29
+   },
+   "move_one": {
+    "median": 69.35375000466593,
+    "p95": 73.18852500175126,
+    "samples": 29
+   },
+   "move_all": {
+    "median": 76.13199998741038,
+    "p95": 78.69224560563453,
+    "samples": 27
+   },
+   "pick": {
+    "median": 62.83945850736927,
+    "p95": 66.32739200576907,
+    "samples": 32
+   },
+   "peak_rss_mb": 636.703125,
+   "repeat": 1
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 40.8330804159923,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.789625002653338,
+    "p95": 1.1624056089203805,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 4.124770493945107,
+    "p95": 4.832393460674211,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 4.098354504094459,
+    "p95": 4.291222595202271,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 13.86716600973159,
+    "p95": 19.406300090486184,
+    "samples": 135
+   },
+   "pick": {
+    "median": 3.461125001194887,
+    "p95": 6.406251786393114,
+    "samples": 300
+   },
+   "peak_rss_mb": 592.921875,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 27.1616198339907,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 252.82410450745374,
+    "p95": 267.2568206457072,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 338.68362501380034,
+    "p95": 356.66048096172744,
+    "samples": 10
+   },
+   "move_one": {
+    "median": 339.435791989672,
+    "p95": 363.6674541980028,
+    "samples": 10
+   },
+   "move_all": {
+    "median": 1171.2517289852258,
+    "p95": 1193.760890091653,
+    "samples": 10
+   },
+   "pick": {
+    "median": 1.4019164955243468,
+    "p95": 1.5502375143114477,
+    "samples": 300
+   },
+   "peak_rss_mb": 1525.0625,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 1.770623207994504,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9269375004805624,
+    "p95": 1.2614690975169651,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3147710016928613,
+    "p95": 3.652406853507273,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.403521502856165,
+    "p95": 2.749918433255516,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 4.273937491234392,
+    "p95": 4.592012509237975,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.5039165009511635,
+    "p95": 2.0600128424121067,
+    "samples": 300
+   },
+   "peak_rss_mb": 146.28125,
+   "repeat": 1
+  },
+  {
+   "backend": "gl",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.0848153750121128,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 6.4388329919893295,
+    "p95": 6.839474683511071,
+    "samples": 259
+   },
+   "orbit": {
+    "median": 7.6539590081665665,
+    "p95": 8.497120207175612,
+    "samples": 259
+   },
+   "peak_rss_mb": 212.640625,
+   "repeat": 1
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 0.9005369999795221,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 5.749958014348522,
+    "p95": 6.085991192958318,
+    "samples": 287
+   },
+   "orbit": {
+    "median": 6.970832997467369,
+    "p95": 7.344182897941209,
+    "samples": 287
+   },
+   "peak_rss_mb": 213.09375,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.3073988749820273,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 2.8878960001748055,
+    "p95": 3.5209520487114787,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 5.388395496993326,
+    "p95": 6.145912794454489,
+    "samples": 300
+   },
+   "peak_rss_mb": 118.984375,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.106351624999661,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9723750117700547,
+    "p95": 1.1993832944426686,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3322914930759,
+    "p95": 3.6235683961422187,
+    "samples": 300
+   },
+   "peak_rss_mb": 106.875,
+   "repeat": 1
+  },
+  {
+   "backend": "gl",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 2.6555229579971638,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 57.20347899477929,
+    "p95": 59.47753081272822,
+    "samples": 34
+   },
+   "orbit": {
+    "median": 59.02170798799489,
+    "p95": 61.03693970217137,
+    "samples": 34
+   },
+   "peak_rss_mb": 238.203125,
+   "repeat": 1
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 2.653044000006048,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 50.66512498888187,
+    "p95": 52.787754192831926,
+    "samples": 39
+   },
+   "orbit": {
+    "median": 52.419040992390364,
+    "p95": 54.52905420388561,
+    "samples": 39
+   },
+   "peak_rss_mb": 243.53125,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 3.3887067909818143,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 25.136625015875325,
+    "p95": 27.351107995491475,
+    "samples": 69
+   },
+   "orbit": {
+    "median": 29.393832985078916,
+    "p95": 31.381208403036,
+    "samples": 69
+   },
+   "peak_rss_mb": 244.0625,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 1.1861346249934286,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.0129580041393638,
+    "p95": 1.3097211354761384,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3730204993626103,
+    "p95": 3.4055274169077183,
+    "samples": 300
+   },
+   "peak_rss_mb": 110.8125,
+   "repeat": 1
+  },
+  {
+   "backend": "gl",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 42.17902849998791,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 581.1047495080857,
+    "p95": 588.2057624869049,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 581.9329579971964,
+    "p95": 589.284116550698,
+    "samples": 10
+   },
+   "peak_rss_mb": 614.921875,
+   "repeat": 1
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 42.11662679098663,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 508.0963540094672,
+    "p95": 524.1887748270528,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 509.1678955068346,
+    "p95": 525.2685562489205,
+    "samples": 10
+   },
+   "peak_rss_mb": 667.875,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 25.891260540985968,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 253.40727050206624,
+    "p95": 263.07636045239633,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 341.79822899750434,
+    "p95": 349.85006438655546,
+    "samples": 10
+   },
+   "peak_rss_mb": 1488.5625,
+   "repeat": 1
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 1.7007115409942344,
+   "picked_correctly": "8/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.0202915000263602,
+    "p95": 1.3879223071853632,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3984379949979484,
+    "p95": 3.7111913465196267,
+    "samples": 300
+   },
+   "peak_rss_mb": 130.359375,
+   "repeat": 1
+  },
+  {
+   "backend": "gl",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.081633541994961,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 1.045208511641249,
+    "p95": 1.3597042154287922,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.5796039951965213,
+    "p95": 1.9706645631231368,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 1.5650205023121089,
+    "p95": 2.2267479143920355,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 1.6160210070665926,
+    "p95": 2.0660770489485007,
+    "samples": 300
+   },
+   "pick": {
+    "median": 2.1352709882194176,
+    "p95": 2.480904151161667,
+    "samples": 300
+   },
+   "peak_rss_mb": 211.59375,
+   "repeat": 2
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 0.8853922080015764,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.5260630132397637,
+    "p95": 0.7396333356155083,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.0524789831833914,
+    "p95": 1.2842360403737985,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 1.0117505153175443,
+    "p95": 1.133631267293822,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 1.1123130097985268,
+    "p95": 1.2828795137465931,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.553374997456558,
+    "p95": 1.8507476095692255,
+    "samples": 300
+   },
+   "peak_rss_mb": 212.625,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.2808653340034653,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 3.199771002982743,
+    "p95": 3.923922289686743,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 5.831937509356067,
+    "p95": 6.595371490402614,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 5.867250001756474,
+    "p95": 6.411408637359274,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 12.89241699851118,
+    "p95": 14.382866900996305,
+    "samples": 155
+   },
+   "pick": {
+    "median": 1.5141460025915876,
+    "p95": 2.23386040161131,
+    "samples": 300
+   },
+   "peak_rss_mb": 116.75,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 100,
+   "opacity": 1.0,
+   "setup_s": 1.1077017089992296,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.1924794962396845,
+    "p95": 1.654322596732527,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.6161459973081946,
+    "p95": 3.7857264629565184,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.57854099618271,
+    "p95": 3.580177381809335,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.5083124928642064,
+    "p95": 3.9776795136276633,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.4822500088484958,
+    "p95": 1.5967583443853073,
+    "samples": 300
+   },
+   "peak_rss_mb": 104.171875,
+   "repeat": 2
+  },
+  {
+   "backend": "gl",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 2.8245782500016503,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 6.415500014554709,
+    "p95": 7.030800002394244,
+    "samples": 233
+   },
+   "orbit": {
+    "median": 8.786666003288701,
+    "p95": 9.613025205908343,
+    "samples": 233
+   },
+   "move_one": {
+    "median": 8.926624985178933,
+    "p95": 9.903549606679006,
+    "samples": 225
+   },
+   "move_all": {
+    "median": 9.644166493671946,
+    "p95": 10.483850000309758,
+    "samples": 208
+   },
+   "pick": {
+    "median": 8.330167009262368,
+    "p95": 9.058750001713634,
+    "samples": 241
+   },
+   "peak_rss_mb": 241.78125,
+   "repeat": 2
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 2.694150291994447,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.6504789926111698,
+    "p95": 0.8995145588414744,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 1.4631040103267878,
+    "p95": 1.7823916554334576,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 1.4153124939184636,
+    "p95": 1.6384500122512693,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 2.4894995003705844,
+    "p95": 3.896474705834408,
+    "samples": 300
+   },
+   "pick": {
+    "median": 2.040542007307522,
+    "p95": 2.5875520979752764,
+    "samples": 300
+   },
+   "peak_rss_mb": 237.296875,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 3.505134957988048,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 25.82441599224694,
+    "p95": 27.86272510420531,
+    "samples": 67
+   },
+   "orbit": {
+    "median": 30.11966700432822,
+    "p95": 32.42542499792762,
+    "samples": 67
+   },
+   "move_one": {
+    "median": 29.77500001725275,
+    "p95": 31.36730833357433,
+    "samples": 68
+   },
+   "move_all": {
+    "median": 106.26270799548365,
+    "p95": 111.8583163974108,
+    "samples": 19
+   },
+   "pick": {
+    "median": 1.4672499964945018,
+    "p95": 1.9952246482716884,
+    "samples": 300
+   },
+   "peak_rss_mb": 249.40625,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 1000,
+   "opacity": 1.0,
+   "setup_s": 1.1635297909961082,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.122812507674098,
+    "p95": 1.4129440620308742,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.523437491618097,
+    "p95": 3.809086052933708,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 3.8224790041567758,
+    "p95": 4.416845829109661,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 3.774520999286324,
+    "p95": 4.089487495366484,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.6727080073906109,
+    "p95": 2.7663336368277687,
+    "samples": 300
+   },
+   "peak_rss_mb": 110.171875,
+   "repeat": 2
+  },
+  {
+   "backend": "gl",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 40.67809062500601,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 59.86981251044199,
+    "p95": 61.846378809423186,
+    "samples": 30
+   },
+   "orbit": {
+    "median": 67.0878960081609,
+    "p95": 70.43035229726229,
+    "samples": 30
+   },
+   "move_one": {
+    "median": 67.9074374929769,
+    "p95": 71.65332894219318,
+    "samples": 30
+   },
+   "move_all": {
+    "median": 77.46802049223334,
+    "p95": 82.06957226502709,
+    "samples": 26
+   },
+   "pick": {
+    "median": 64.21304200193845,
+    "p95": 66.50736657175003,
+    "samples": 32
+   },
+   "peak_rss_mb": 588.390625,
+   "repeat": 2
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 40.591676083015045,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 0.800458001322113,
+    "p95": 0.9640333068091422,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 4.134061993681826,
+    "p95": 5.313426766952035,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 4.183124998235144,
+    "p95": 4.852133349049838,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 14.097999985096976,
+    "p95": 18.8784416008275,
+    "samples": 133
+   },
+   "pick": {
+    "median": 3.0655625014333054,
+    "p95": 3.640638146316633,
+    "samples": 300
+   },
+   "peak_rss_mb": 624.71875,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 25.94924612500472,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 243.39106249681208,
+    "p95": 253.51478575903457,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 332.66202101367526,
+    "p95": 340.02292133664014,
+    "samples": 10
+   },
+   "move_one": {
+    "median": 327.69356250355486,
+    "p95": 340.3817097496358,
+    "samples": 10
+   },
+   "move_all": {
+    "median": 1146.1076459963806,
+    "p95": 1452.8506479400676,
+    "samples": 10
+   },
+   "pick": {
+    "median": 1.5082500176504254,
+    "p95": 2.7231583633692935,
+    "samples": 300
+   },
+   "peak_rss_mb": 1478.609375,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 10000,
+   "opacity": 1.0,
+   "setup_s": 1.9447496249922551,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.0868749959627166,
+    "p95": 1.3595565804280343,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.45631200959906,
+    "p95": 3.6344145948532978,
+    "samples": 300
+   },
+   "move_one": {
+    "median": 2.5047505041584373,
+    "p95": 3.735176754707936,
+    "samples": 300
+   },
+   "move_all": {
+    "median": 4.30393751594238,
+    "p95": 4.7524253008305095,
+    "samples": 300
+   },
+   "pick": {
+    "median": 1.4641460147686303,
+    "p95": 1.7262461347854696,
+    "samples": 300
+   },
+   "peak_rss_mb": 147.8125,
+   "repeat": 2
+  },
+  {
+   "backend": "gl",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.0686614580044989,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 6.3324375078082085,
+    "p95": 6.649802002357319,
+    "samples": 266
+   },
+   "orbit": {
+    "median": 7.5542705017142,
+    "p95": 7.928708502731752,
+    "samples": 266
+   },
+   "peak_rss_mb": 211.484375,
+   "repeat": 2
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 0.893132290977519,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 5.569125496549532,
+    "p95": 6.014520244207233,
+    "samples": 296
+   },
+   "orbit": {
+    "median": 6.765916492440738,
+    "p95": 7.251603987242561,
+    "samples": 296
+   },
+   "peak_rss_mb": 211.140625,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.3428828339965548,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 3.3459794940426946,
+    "p95": 3.8245913412538357,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 5.988771008560434,
+    "p95": 6.460223250905983,
+    "samples": 300
+   },
+   "peak_rss_mb": 121.546875,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 100,
+   "opacity": 0.5,
+   "setup_s": 1.0456685829849448,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 0.9962500043911859,
+    "p95": 1.3379235417232849,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.341083498322405,
+    "p95": 2.786000007472467,
+    "samples": 300
+   },
+   "peak_rss_mb": 105.453125,
+   "repeat": 2
+  },
+  {
+   "backend": "gl",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 2.7037650829879567,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 56.95587499940302,
+    "p95": 59.040154157264624,
+    "samples": 34
+   },
+   "orbit": {
+    "median": 58.897583512589335,
+    "p95": 60.91200019873213,
+    "samples": 34
+   },
+   "peak_rss_mb": 246.1875,
+   "repeat": 2
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 2.810717917018337,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 50.67816600785591,
+    "p95": 52.661449955485296,
+    "samples": 38
+   },
+   "orbit": {
+    "median": 52.44604148901999,
+    "p95": 54.41509810189018,
+    "samples": 38
+   },
+   "peak_rss_mb": 248.515625,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 3.7972500000032596,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 25.151707988698035,
+    "p95": 26.9212795101339,
+    "samples": 67
+   },
+   "orbit": {
+    "median": 29.214874986791983,
+    "p95": 31.172329594846815,
+    "samples": 67
+   },
+   "peak_rss_mb": 244.40625,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 1000,
+   "opacity": 0.5,
+   "setup_s": 1.155500042019412,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.0097085032612085,
+    "p95": 1.3281527033541354,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 2.3521039984188974,
+    "p95": 2.7585395917412834,
+    "samples": 300
+   },
+   "peak_rss_mb": 108.765625,
+   "repeat": 2
+  },
+  {
+   "backend": "gl",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 42.4565552919812,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 571.4671455061762,
+    "p95": 592.4119024552056,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 572.5404580007307,
+    "p95": 593.4776123525808,
+    "samples": 10
+   },
+   "peak_rss_mb": 604.53125,
+   "repeat": 2
+  },
+  {
+   "backend": "gl-fixed",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 43.28596933299559,
+   "picked_correctly": "6/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "4.1 Metal - 89.3",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "MSAA 4x"
+   },
+   "orbit_cpu": {
+    "median": 511.81497948709875,
+    "p95": 553.1778188887982,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 512.8142499888781,
+    "p95": 554.141837642237,
+    "samples": 10
+   },
+   "peak_rss_mb": 596.390625,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-naive",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 26.009489207994193,
+   "picked_correctly": "9/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 254.30079200305045,
+    "p95": 268.29434143874096,
+    "samples": 10
+   },
+   "orbit": {
+    "median": 338.28541649563704,
+    "p95": 358.78747674432816,
+    "samples": 10
+   },
+   "peak_rss_mb": 1462.953125,
+   "repeat": 2
+  },
+  {
+   "backend": "pygfx-batched",
+   "n": 10000,
+   "opacity": 0.5,
+   "setup_s": 1.7452492919983342,
+   "picked_correctly": "8/9",
+   "info": {
+    "gpu": "Apple M1 Max",
+    "api": "Metal",
+    "pixel_ratio": 2.0,
+    "framebuffer": [
+     2560,
+     1600
+    ],
+    "antialiasing": "ddaa"
+   },
+   "orbit_cpu": {
+    "median": 1.204041502205655,
+    "p95": 1.5012395931989886,
+    "samples": 300
+   },
+   "orbit": {
+    "median": 4.997166994144209,
+    "p95": 5.384371163381729,
+    "samples": 300
+   },
+   "peak_rss_mb": 132.671875,
+   "repeat": 2
+  }
+ ]
+}
