@@ -99,7 +99,8 @@ def main() -> None:
             viewer.state.set("renderer.view", "perspective")
             viewer.state.set("renderer.show_grid", False)
             resize(1800, 1100)
-            look(viewport, (span * 0.95, -half * 1.7, 14.0), (0.0, 0.0, 3.5))
+            # From the side the clerestories face, low enough to read each glazed step.
+            look(viewport, (span * 1.05, half * 1.2, 9.0), (0.0, 0.0, 8.0))
             for mode in ("lighted", "pygfx", "realistic"):
                 viewer.state.set("renderer.rendermode", mode)
                 viewport.grabFramebuffer().save(str(out / f"dieste-{mode}.png"))

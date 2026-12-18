@@ -11,7 +11,7 @@ A hall after Eladio Dieste: nine Gaussian vaults with their clerestory steps, 38
 - `Scene` checked whether an item was still referenced by scanning every object, once per object added.
 - `TreeNode.add` checked for an existing child with `node in self._children`, a list scan, once per object added.
 
-Both are fixed in [compas#1574](https://github.com/compas-dev/compas/pull/1574). Adding 40,000 objects went from 343.7 s to 1.4 s. Nothing was rewritten in another language; two lookups became O(1).
+Both are fixed in [compas#1574](https://github.com/compas-dev/compas/pull/1574). Adding 40,000 objects went from 343.7 s to about 1 s. Nothing was rewritten in another language; two lookups became O(1).
 
 The per-object model still costs about 0.2 ms an object in compas_viewer (drawing conversion, and buffers grown with `np.append`, which is quadratic again). That is fine for thousands of objects and wrong for a million. So the branch now has a batched path:
 
@@ -36,7 +36,7 @@ One scene object, one draw call, picking that returns the brick. On the M1 Max, 
 
 All four looks (shaded, lighted, pygfx, realistic) and ghosting work on instances. Shadows from instances are not in yet.
 
-@petrasvestartas on Rust: the 410 seconds were two list scans. A compiled language would have made them faster by a constant and kept them quadratic. With the algorithms right, Python hands numpy arrays to the GPU and stays out of the way.
+On Rust: the 410 seconds were two list scans. A compiled language would have made them faster by a constant and kept them quadratic. With the algorithms right, Python hands numpy arrays to the GPU and stays out of the way.
 
 Next I'll build a Dieste-like landscape vault of a million bricks from the same strips, so the instancing has a structure worth looking at.
 
