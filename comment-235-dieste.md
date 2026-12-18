@@ -34,7 +34,9 @@ One scene object, one draw call, picking that returns the brick. On the M1 Max, 
 | 1,000,000 | 0.06 s | 1 ms | 11 ms | 0.54 GB |
 | 4,000,000 | 0.2 s | 1 ms | 60 ms | 1.4 GB |
 
-All four looks (shaded, lighted, pygfx, realistic) and ghosting work on instances. Shadows from instances are not in yet.
+All the looks (shaded, lighted, pygfx, realistic) and ghosting work on instances, with shadows and translucent glass. This is the hall again, built with them: one `Instances` for the vault bricks, one for the piers, one for the glazing, and each frame switches on the next rows ([movie](https://github.com/jf---/compas-viewer-wgpu-spike/blob/main/results/dieste/dieste-build.mp4), [script](https://github.com/jf---/compas-viewer-wgpu-spike/blob/main/bench/dieste_build.py)):
+
+![The Dieste hall going up: piers, beams and ties, each vault from both springings to its crown, then the clerestory glazing](https://raw.githubusercontent.com/jf---/compas-viewer-wgpu-spike/main/results/dieste/dieste-build.gif)
 
 On Rust: the 410 seconds were two list scans. A compiled language would have made them faster by a constant and kept them quadratic. With the algorithms right, Python hands numpy arrays to the GPU and stays out of the way.
 

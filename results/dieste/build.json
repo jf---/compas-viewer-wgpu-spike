@@ -1,0 +1,10 @@
+{
+  "frames": 341,
+  "bricks": 38204,
+  "glazing": 651,
+  "median_ms_update_render_save": 62.5,
+  "frame_size": [
+    1600,
+    900
+  ]
+}
