@@ -1,6 +1,7 @@
 """Time the two opt-in viewports as live Qt widgets: orbit and repaint, until Qt has painted.
 
     python bench/live_viewport.py            # needs the wgpu-viewport branch of compas_viewer
+    python bench/live_viewport.py wgpu       # one backend only
 
 Unlike the other cases, this includes getting the frame into the Qt window.
 """
@@ -44,6 +45,8 @@ def case(backend: str, n: int, opacity: float) -> None:
     else:
         from compas_viewer.renderer._viewport import Viewport
     viewport = Viewport(state=ViewerState(config), _preview_startup=False)
+    if backend == "wgpu":
+        viewport._vsync = False  # like OpenGL's swap interval 0: time the frame, not the display
 
     drawings = []
     from compas.geometry import Transformation
@@ -58,6 +61,8 @@ def case(backend: str, n: int, opacity: float) -> None:
     viewport.set_drawings("bench", drawings)
     viewport.resize(*sc.LOGICAL_SIZE)
     viewport.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating)
+    # macOS does not paint covered windows, so keep it on top, still without focus.
+    viewport.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint)
     viewport.show()
     viewport.camera.target.set(0, 0, 0, False)
     viewport.camera.distance = sc.DISTANCE
@@ -83,14 +88,17 @@ def case(backend: str, n: int, opacity: float) -> None:
     viewport.close()
 
 
-def main() -> None:
+def main(backends: tuple[str, ...] = ("opengl", "wgpu")) -> None:
     for opacity in (1.0, 0.5):
         for n in COUNTS:
-            for backend in ("opengl", "wgpu"):
+            for backend in backends:
                 result = subprocess.run([sys.executable, __file__, backend, str(n), str(opacity)], capture_output=True, text=True, timeout=400)
                 lines = [line for line in result.stdout.splitlines() if line.startswith("{")]
                 print(lines[-1] if lines else f"{backend} {n} {opacity} failed: {result.stderr[-400:]}", flush=True)
 
 
 if __name__ == "__main__":
-    case(sys.argv[1], int(sys.argv[2]), float(sys.argv[3])) if len(sys.argv) > 1 else main()
+    if len(sys.argv) == 4:
+        case(sys.argv[1], int(sys.argv[2]), float(sys.argv[3]))
+    else:
+        main(tuple(sys.argv[1:]) or ("opengl", "wgpu"))

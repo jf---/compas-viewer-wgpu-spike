@@ -14,15 +14,22 @@ buffers that the renderer draws from, so nothing travels back to Python. The mac
 has no compute shaders. It is one Python file: [demo/million_bricks.py](demo/million_bricks.py).
 
 It runs on the experimental [`wgpu-viewport`](https://github.com/jf---/compas_viewer/tree/wgpu-viewport)
-branch of compas_viewer:
+branch of compas_viewer. The environment comes from conda-forge through [pixi](https://pixi.sh), because
+BReps and NURBS need [compas_occ](https://github.com/compas-dev/compas_occ) and pythonocc, which are not on PyPI:
 
     git clone https://github.com/jf---/compas-viewer-wgpu-spike.git && cd compas-viewer-wgpu-spike
-    uv venv --python 3.13
-    uv pip install "compas_viewer @ git+https://github.com/jf---/compas_viewer.git@wgpu-viewport" "pygfx==0.18.0"
-    uv run --no-project python demo/million_bricks.py            # or a smaller number, such as 250000
+    pixi run demo                                   # or: pixi run python demo/million_bricks.py 250000
 
 The bricks are drawn by the demo itself, as one instanced object. They are not a million COMPAS scene
 objects, and cannot be selected one by one.
+
+## BReps
+
+BReps come out of OCC's tessellation as the same faces, edges and points as any other object, so the
+wgpu viewport draws, lights and picks them like everything else. Here a box minus a cylinder, built with
+compas_occ, with its edges switched on ([bench/brep_check.py](bench/brep_check.py), `pixi run brep`):
+
+![A box with a cylindrical hole, as a BRep on the wgpu viewport](results/brep/brep-boolean.png)
 
 ## The benchmark
 
@@ -52,21 +59,22 @@ box for nine picks; the score is in the raw data.
 
 ## In a live window
 
-The numbers above are rendered offscreen. These are milliseconds between frames in a visible window on
-the 120 Hz display, where 8.3 ms is the limit for `wgpu`. Both columns are the opt-in `Viewport` of
-compas_viewer, which already avoids the Python loop: the 3.0.0 one on OpenGL, and the experimental
-wgpu version ([bench/live_viewport.py](bench/live_viewport.py)).
+The numbers above are rendered offscreen. These are median milliseconds between frames in a visible
+window, without waiting for the display. Both backends are the opt-in `Viewport` of compas_viewer, which
+already avoids the Python loop: the 3.0.0 one on OpenGL, and the experimental wgpu version
+([bench/live_viewport.py](bench/live_viewport.py), `python bench/live_viewport.py wgpu` for one backend).
 
-| Boxes | OpenGL `Viewport` | wgpu `Viewport` |
-|---|---:|---:|
-| 1,000 opaque | 1.5 | 8.3 |
-| 10,000 opaque | 3.5 | 9.3 |
-| 1,000 translucent | 52 | 8.4 |
-| 10,000 translucent | 502 | 10.2 |
+| Boxes | OpenGL `Viewport` | wgpu, copied through Qt | wgpu, presented to the window |
+|---|---:|---:|---:|
+| 1,000 opaque | 1.5 | 8.3 | 1.9 |
+| 10,000 opaque | 3.5 | 9.3 | 2.3 |
+| 1,000 translucent | 52 | 8.4 | 2.1 |
+| 10,000 translucent | 502 | 10.2 | not measured yet |
 
-For opaque scenes the OpenGL `Viewport` is faster. A wgpu frame takes 5 to 7 ms, of which about 3 ms is
-copying the image back for Qt. Translucent scenes are where wgpu wins, with approximate blending where
-different translucent objects overlap.
+The wgpu viewport first copied every frame back to the CPU for Qt to paint, about 3 ms a frame. It now
+presents straight to the window through [rendercanvas](https://github.com/pygfx/rendercanvas) on macOS
+and Windows, which makes it faster than OpenGL for opaque scenes too. Translucent scenes are blended
+approximately where different translucent objects overlap.
 
 ## Read this before quoting a number
 
@@ -86,8 +94,12 @@ different translucent objects overlap.
 
 ## Run it
 
+The offscreen benchmark measures the released compas_viewer 3.0.0, so it has its own environment:
+
     uv venv --python 3.13 && uv pip install compas_viewer==3.0.0 pygfx==0.18.0 psutil matplotlib
     .venv/bin/python bench/run.py       # about 20 minutes, --quick for a short run
     .venv/bin/python bench/report.py
+
+The demo, the BRep check and the live window benchmark run in the pixi environment (`pixi run ...`).
 
 A process that passes 10 GB of memory is stopped.

@@ -1,0 +1,15 @@
+{
+  "bricks": 38204,
+  "checks": {
+    "low_edge_rise": 3.4,
+    "high_edge_rise": 4.4,
+    "clerestory_at_midspan": 1.0,
+    "vault_blocks": 4483,
+    "vault_contacts": 12934
+  },
+  "realistic_frame_ms_with_download": 41.5,
+  "frame_size": [
+    1800,
+    1100
+  ]
+}
